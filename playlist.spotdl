@@ -1,0 +1,39 @@
+[
+    {
+        "name": "Illegal",
+        "artists": [
+            "PinkPantheress"
+        ],
+        "artist": "PinkPantheress",
+        "genres": [
+            "",
+            ""
+        ],
+        "disc_number": 1,
+        "disc_count": 1,
+        "album_name": "Fancy That",
+        "album_artist": "PinkPantheress",
+        "duration": 149,
+        "year": 2025,
+        "date": "2025-05-09",
+        "track_number": 1,
+        "tracks_count": 9,
+        "song_id": "1WmBVbFmLt0w6zPP37TeCG",
+        "explicit": false,
+        "publisher": "Warner Records",
+        "url": "https://open.spotify.com/track/1WmBVbFmLt0w6zPP37TeCG",
+        "isrc": "",
+        "cover_url": "https://i.scdn.co/image/ab67616d0000b2732a6a5bd7ec690d91a384245d",
+        "copyright_text": "",
+        "download_url": null,
+        "lyrics": null,
+        "popularity": 10,
+        "album_id": "3o81FH5FTYVtoBQOZr3T7y",
+        "list_name": "Illegal",
+        "list_url": "https://open.spotify.com/playlist/2N8UVaWFHTC3KP2wAtCi47?si=addc2483a4bd4365",
+        "list_position": 1,
+        "list_length": 1,
+        "artist_id": "78rUTD7y6Cy67W1RVzYs7t",
+        "album_type": "album"
+    }
+]
